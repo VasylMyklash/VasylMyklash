@@ -4,8 +4,8 @@ Applied AI Engineer | Multi-Agent Systems · Advanced RAG · MCP · LLM Orchestr
 
 ### Open Source Contributions
 
-[PrefectHQ/fastmcp #6892](https://github.com/PrefectHQ/fastmcp/pull/6892)
-[HKUDS/LightRAG #5226](https://github.com/HKUDS/LightRAG/pull/5226)
+- [PrefectHQ/fastmcp #6892](https://github.com/PrefectHQ/fastmcp/pull/6892)
+- [HKUDS/LightRAG #5226](https://github.com/HKUDS/LightRAG/pull/5226)
 
 ### Links
 
